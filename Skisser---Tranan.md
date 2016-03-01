@@ -1,2 +1,2 @@
-Detta är några av skisserna som vi gjort inför projektet tranan.
+![](https://github.com/itggot-lukas-jigberg/Tranan/blob/master/Resturangen%20Tranan/misc/skiss/20160301_130556.jpg)Detta är några av skisserna som vi gjort inför projektet tranan.
 De har huvudsakligen använts som brainstorm material och beskrivningar för partnern, och därför har inte alla idéer nått hela vägen till slutprodukten.
